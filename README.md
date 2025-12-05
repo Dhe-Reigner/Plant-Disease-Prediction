@@ -104,3 +104,55 @@ Simply push to your GitHub remote:
 
 git push github main
 
+
+
+📱 Mobile App (Optional)
+
+You can convert the model into a mobile APK using:
+
+Rork AI (no-code)
+
+React Native (API-based)
+
+Flutter (API-based)
+
+API Endpoint options:
+
+Hugging Face Inference API
+
+Custom FastAPI backend
+
+📁 Project Structure
+```
+plant-disease-detection/
+│
+├── app.py                   # Streamlit App
+├── model/                   # Saved model (.h5 or SavedModel)
+├── notebooks/               # Training notebooks
+├── data/                    # Sample test images
+├── utils/                   # Helper functions
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+🎯 Future Improvements
+
+Build a mobile version
+
+Add more crop categories
+
+Improve model accuracy via augmentation
+
+Add explainability (Grad-CAM)
+
+Add database + user accounts
+
+🤝 Contributions
+
+Pull requests are welcome!
+You can also open issues for bugs, enhancements, or ideas.
+
+📜 License
+
+MIT License
