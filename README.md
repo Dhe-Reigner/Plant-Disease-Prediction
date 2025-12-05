@@ -85,3 +85,22 @@ pip install -r requirements.txt
 3. Run the Streamlit App
 streamlit run app.py
 
+
+📦 Deployment
+🔹 Hugging Face
+
+The same project is deployed at:
+https://huggingface.co/spaces/Tabbs/Plant_Disease_Prediction
+
+The Space auto-deploys when you push updates using:
+
+git add .
+git commit -m "update"
+git push
+
+🔹 GitHub
+
+Simply push to your GitHub remote:
+
+git push github main
+
