@@ -20,6 +20,12 @@ If you have any questions, checkout our [documentation](https://docs.streamlit.i
 forums](https://discuss.streamlit.io).
 # Plant-Disease-Prediction
 
+🌱 Plant Disease Detection Using CNN
+
+A Deep Learning system for detecting crop diseases from leaf images using Convolutional Neural Networks (CNNs). The model is trained on the PlantVillage Dataset, deployed via Streamlit, and hosted on Hugging Face Spaces.
+
+This project supports the UN Sustainable Development Goal (SDG) 2 – Zero Hunger, by enabling early detection of plant diseases to improve food security.
+
 
 🚀 Features
 
